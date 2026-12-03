@@ -1,8 +1,8 @@
-# Hey there, I'm William Proulx 👋
+# Hey, I'm William 👋
 
 <div align="center">
   
-###  Student | Code and Cybersecurity Enthusiast
+###  Student | Cybersecurity Enthusiast
 
 
 📍 **Quebec, Canada** 
